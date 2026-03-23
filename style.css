@@ -1,0 +1,159 @@
+/* ===== Body & Fonts ===== */
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg, #001f3f, #003366);
+  color: #cce0ff;
+  line-height: 1.5;
+  scroll-behavior: smooth;
+}
+
+/* ===== Header ===== */
+header {
+  text-align: center;
+  padding: 60px 20px;
+  background: rgba(0, 0, 51, 0.8);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.5);
+}
+
+header h1 {
+  margin: 0;
+  font-size: 2rem;
+  color: #66b2ff;
+  text-shadow: 0 0 15px #66b2ff;
+  letter-spacing: 1px;
+}
+
+header p {
+  font-size: 1rem;
+  color: #99ccff;
+  margin-top: 5px;
+  text-shadow: 0 0 10px #99ccff;
+}
+
+/* ===== Navigation ===== */
+nav {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  padding: 10px 0;
+  background: rgba(0, 0, 51, 0.7);
+  box-shadow: 0 2px 10px rgba(0,0,0,0.3);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+nav a {
+  color: #66b2ff;
+  font-weight: 500;
+  font-size: 0.9rem;
+  text-decoration: none;
+  position: relative;
+  padding-bottom: 3px;
+  transition: all 0.3s ease;
+  text-shadow: 0 0 5px #66b2ff;
+}
+
+nav a::after {
+  content: '';
+  position: absolute;
+  width: 0%;
+  height: 2px;
+  bottom: 0;
+  left: 0;
+  background-color: #99ccff;
+  transition: 0.3s;
+  border-radius: 5px;
+}
+
+nav a:hover::after {
+  width: 100%;
+}
+
+/* ===== Sections ===== */
+section {
+  max-width: 850px;
+  margin: 50px auto;
+  padding: 0 20px;
+}
+
+section h2 {
+  color: #66b2ff;
+  border-bottom: 2px solid #66b2ff;
+  display: inline-block;
+  margin-bottom: 20px;
+  font-size: 1.5rem;
+  text-shadow: 0 0 8px #66b2ff;
+}
+
+/* ===== Boxes ===== */
+.box {
+  background: rgba(0,0,51,0.3);
+  padding: 25px;
+  border-radius: 15px;
+  margin-bottom: 20px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.5);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.box:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 25px rgba(0,0,0,0.7);
+}
+
+/* ===== Skills ===== */
+.skill {
+  margin-bottom: 20px;
+}
+
+.skill-name {
+  font-weight: 500;
+  margin-bottom: 8px;
+  font-size: 0.95rem;
+  color: #99ccff;
+  text-shadow: 0 0 6px #99ccff;
+}
+
+.progress {
+  background: rgba(0,0,51,0.5);
+  border-radius: 12px;
+  overflow: hidden;
+  height: 14px;
+}
+
+.progress-bar {
+  height: 100%;
+  background: linear-gradient(90deg, #66b2ff, #99ccff);
+  width: 0%;
+  animation: load 2s forwards;
+  border-radius: 12px;
+  box-shadow: 0 0 6px #66b2ff;
+}
+
+/* ===== Animation ===== */
+@keyframes load {
+  from { width: 0%; }
+  to { width: var(--width); }
+}
+
+/* ===== Footer ===== */
+footer {
+  text-align: center;
+  padding: 20px 0;
+  background: rgba(0,0,51,0.7);
+  color: #99ccff;
+  font-size: 0.85rem;
+  letter-spacing: 1px;
+  text-shadow: 0 0 4px #66b2ff;
+  box-shadow: 0 -4px 10px rgba(0,0,0,0.3);
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 600px) {
+  header h1 { font-size: 1.6rem; }
+  nav { flex-direction: column; gap: 15px; }
+  section { margin: 30px auto; }
+  .box { padding: 20px; }
+  .skill-name { font-size: 0.9rem; }
+}
